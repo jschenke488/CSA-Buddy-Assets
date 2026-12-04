@@ -1,5 +1,13 @@
 # CSA Buddy Assets
 
+## Important Notice
+
+I have moved all the repos from GitHub to Tangled. For more information on Tangled, see [What is Tangled](https://tangled.org/docs/introduction/). The repos are now available at:
+
+- Assets: [https://tangled.org/did:plc:rukwchqv7e6uczhvkt5iuv3j](https://tangled.org/did:plc:rukwchqv7e6uczhvkt5iuv3j)
+- Android: [https://tangled.org/did:plc:rpmd6hz7bkdprgr53y3yxt5q](https://tangled.org/did:plc:rpmd6hz7bkdprgr53y3yxt5q)
+- iOS: [https://tangled.org/did:plc:h32qgvughvsa2vt46fgx4aop](https://tangled.org/did:plc:h32qgvughvsa2vt46fgx4aop)
+
 ## Contributing
 
 All the content is in reference.html. LED patterns are done using CSS found in style.css. reference-accessible.html is an exact copy of reference.html with the following lines removed:
